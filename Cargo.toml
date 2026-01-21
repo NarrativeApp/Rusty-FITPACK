@@ -3,14 +3,14 @@ name = "rusty-fitpack"
 version = "0.2.0"
 authors = ["Joscha Hoche joscha.hoche@uni-wuerzburg.de"]
 edition = "2021"
-repository = "https://github.com/mitric-lab/Rusty-FITPACK"
+repository = "https://github.com/NarrativeApp/Rusty-FITPACK"
 license = "GPL-3.0"
 readme = "README.md"
 description = "1D routines for spline interpolation and fitting"
 keywords = ["FITPACK", "spline", "interpolation"]
 
 [dependencies]
-ndarray = "0.12"
+ndarray = "0.16"
 
 # enable LaTeX rendering in documentation
 [package.metadata.docs.rs]
